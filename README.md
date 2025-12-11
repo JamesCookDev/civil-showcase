@@ -90,4 +90,4 @@ Como este é um projeto acadêmico, as contribuições diretas de código são r
 | Nome | Papel | Redes |
 | :--- | :--- | :--- |
 | **James Cook Junior** | *Desenvolvedor Fullstack* | [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JamesCookDev) |
-| **Flavio Vinicius Leite** | *Desenvolvedor Backend* | [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/FlavioLeite29)
+| **Flavio Vinicius Leite** | *Engenheiro da Computação* | [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/FlavioLeite29)
